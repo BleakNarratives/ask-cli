@@ -1,10 +1,10 @@
-# Askhole CLI: Your Sinister Command Hub
+# ask-cli: Guided Command Hub
 
-This CLI tool, `askhole`, serves as a guided assistant for navigating, setting up, and executing various components of your development environment, particularly within the context of the ShipWrekD OS and its autonomous agent swarms. It's designed to streamline your workflow, making it easier to manage complex projects with simple commands.
+This CLI tool, `ask-cli` (script `askhole.py`), serves as a guided assistant for navigating, setting up, and executing various components of your development environment, particularly within the context of the ShipWrekD OS and its autonomous agent swarms. It's designed to streamline your workflow, making it easier to manage complex projects with simple commands.
 
 ## Philosophy
 
-Embodying the 'Sinister Strategy' or 'Left Hand Path,' Askhole aims to empower autonomous power architecture synthesis. It provides a user-friendly interface to interact with sophisticated AI-driven agent swarms and development tools.
+Embodying the 'Sinister Strategy' or 'Left Hand Path,' ask-cli aims to empower autonomous power architecture synthesis. It provides a user-friendly interface to interact with sophisticated AI-driven agent swarms and development tools.
 
 ## Features
 
@@ -21,16 +21,16 @@ Embodying the 'Sinister Strategy' or 'Left Hand Path,' Askhole aims to empower a
     pkg update && pkg upgrade
     pkg install python
     ```
-2.  **Clone or copy the `askhole.py` script into the `askhole-cli` directory within your project root.** (This step is typically done by the orchestrator agent.)
+2.  **Clone or copy the `askhole.py` script into the `ask-cli` directory within your project root.** (This step is typically done by the orchestrator agent.)
 
 ## Usage
 
 ### Interactive Mode
 
-Navigate to the `askhole-cli` directory and run the script:
+Navigate to the `ask-cli` directory and run the script:
 
 ```bash
-cd askhole-cli
+cd ask-cli
 python3 askhole.py
 ```
 
